@@ -1,0 +1,25 @@
+{
+  "name": "sls-studio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Remotion video studio for Sudut Lorong Sunyi (Shorts & Reels 60-75s)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts SudutLorongSunyi",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "@remotion/install-whisper-cpp": "4.0.545",
+    "@remotion/media": "4.0.545",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

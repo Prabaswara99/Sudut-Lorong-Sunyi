@@ -1,0 +1,380 @@
+{
+  "id": "ep10-kota-gaib-saranjana",
+  "title": "Kota Gaib Saranjana",
+  "format": "uji_legenda",
+  "label": "FAKTA × LEGENDA",
+  "maxDurationSec": 110,
+  "audio": {
+    "voice": "Algenib",
+    "model": "gemini-3.1-flash-tts-preview",
+    "voSpeed": 1.25,
+    "bgmPreset": "legenda",
+    "bgmVolume": 0.28,
+    "enableSfx": true
+  },
+  "sources": [
+    "Salomon Müller (1845) — Kaart van de Kust- en Binnenlanden van Banjermasing (Reizen en onderzoekingen in den Indischen Archipel)",
+    "Pieter Johannes Veth (1869) — Aardrijkskundig en statistisch woordenboek van Nederlandsch Indie, hlm. 252 (entri Sarandjana)",
+    "Mansyur (2018) — Saranjana in Historical Record: The City's Invisibility in Pulau Laut, South Kalimantan (Sejarawan ULM)",
+    "Kompas.com, Detik.com & Tribunnews — Kajian sejarah Pulau Laut, Desa Oka-Oka, dan legenda urban Kotabaru"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "photo": "pelabuhan-kotabaru.jpg",
+      "photoPos": "50% 50%",
+      "flicker": true,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.52,
+          "photo": "pelabuhan-kotabaru.jpg",
+          "frameStyle": "archival",
+          "mood": "misteri",
+          "headline": [
+            {
+              "text": "ALAT BERAT DIKIRIM.",
+              "accent": false,
+              "size": 88
+            },
+            {
+              "text": "KOTANYA TAK ADA.",
+              "accent": true,
+              "size": 88
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.48,
+          "startPhrase": "pemeta Belanda",
+          "photo": "peta-muller-1845.jpg",
+          "photoPos": "50% 65%",
+          "transition": "cut_flash",
+          "mood": "arsip",
+          "headline": [
+            {
+              "text": "PADAHAL PADA 1845,",
+              "accent": false,
+              "size": 84
+            },
+            {
+              "text": "NAMANYA TERTULIS.",
+              "accent": true,
+              "size": 86
+            }
+          ]
+        }
+      ],
+      "narration": "Alat berat dari Jakarta disebut dikirim ke kota ini, tapi namanya hilang dari peta modern. Padahal pada 1845, pemeta Belanda pernah menulisnya. Apa yang sebenarnya ada di sana?"
+    },
+    {
+      "id": "klaim",
+      "type": "context",
+      "photo": "siring-laut-sore.jpg",
+      "badge": "KLAIM POPULER · KOTABARU",
+      "shots": [
+        {
+          "type": "map_radar",
+          "durationRatio": 0.5,
+          "map": {
+            "title": "PULAU LAUT · KOTABARU",
+            "coords": "3°57'S 116°12'E",
+            "elevation": "DESA OKA-OKA · KALIMANTAN SELATAN",
+            "image": "map-saranjana.jpg",
+            "geo": {
+              "centerLat": -3.6,
+              "centerLon": 116.2,
+              "zoom": 9,
+              "style": "satellite"
+            },
+            "routeMode": "trail",
+            "route": [
+              {
+                "label": "KOTABARU",
+                "lat": -3.238,
+                "lon": 116.224,
+                "labelPos": "top"
+              },
+              {
+                "label": "DESA OKA-OKA",
+                "lat": -3.9547,
+                "lon": 116.204,
+                "labelPos": "bottom"
+              }
+            ],
+            "revealPhoto": "siring-laut-sore.jpg",
+            "revealCaption": "PESISIR PULAU LAUT",
+            "revealSubline": "KOTABARU · KALIMANTAN SELATAN"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.5,
+          "startPhrase": "kota megah",
+          "photo": "sunset-kotabaru.jpg",
+          "frameStyle": "archival",
+          "mood": "misteri",
+          "factBar": {
+            "value": "1845",
+            "label": "PERTAMA KALI TERCATAT DI PETA"
+          }
+        }
+      ],
+      "narration": "Ini Pulau Laut di Kabupaten Kotabaru, Kalimantan Selatan. Di sinilah beredar klaim populer tentang Saranjana: kota megah tak kasatmata dengan gedung pencakar langit yang hanya terlihat oleh orang tertentu."
+    },
+    {
+      "id": "cerita",
+      "type": "beat",
+      "photo": "panggung-siring-laut.jpg",
+      "badge": "CERITA WARGA",
+      "shots": [
+        {
+          "type": "quote_card",
+          "durationRatio": 0.54,
+          "quote": {
+            "sourceLabel": "CERITA LISAN · ERA 1980-AN",
+            "quote": "Pesanan alat berat dari Jakarta berstatus lunas ke alamat Saranjana — namun wilayahnya tak ditemukan di peta dinas Kotabaru.",
+            "attribution": "Legenda Urban Kalimantan Selatan",
+            "photo": "pelabuhan-kotabaru.jpg"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.46,
+          "startPhrase": "penonton konser",
+          "photo": "panggung-siring-laut.jpg",
+          "photoPos": "50% 50%",
+          "transition": "cut_flash",
+          "mood": "misteri",
+          "headline": [
+            {
+              "text": "LAUTAN PENONTON.",
+              "accent": false,
+              "size": 84
+            },
+            {
+              "text": "MENDADAK LENYAP.",
+              "accent": true,
+              "size": 84
+            }
+          ]
+        }
+      ],
+      "narration": "Menurut cerita warga yang beredar sejak 1980-an, sejumlah alat berat lunas dipesan ke alamat Saranjana, namun tak ada di peta dinas. Kisah lain menyebut penonton konser di Kotabaru mendadak lenyap seusai acara."
+    },
+    {
+      "id": "catatan",
+      "type": "beat",
+      "photo": "peta-muller-1845.jpg",
+      "badge": "CATATAN RESMI",
+      "shots": [
+        {
+          "type": "evidence_card",
+          "durationRatio": 0.55,
+          "evidence": {
+            "docId": "ARSIP // KARTOGRAFI 1845",
+            "agency": "PETA SALOMON MÜLLER",
+            "date": "1845",
+            "headline": "TANDJONG SERANDJANA",
+            "summary": "Peta pesisir Banjermasing mencatat Tandjong Serandjana di tenggara Pulau Laut — berstatus wilayah tanjung, bukan kota modern.",
+            "highlight": "Tandjong Serandjana",
+            "photo": "peta-muller-1845.jpg"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.45,
+          "startPhrase": "kamus geografi",
+          "photo": "peta-borneo-lama.jpg",
+          "photoPos": "50% 60%",
+          "frameStyle": "archival",
+          "mood": "arsip",
+          "transition": "zoom_punch",
+          "factBar": {
+            "value": "1869",
+            "label": "KAMUS GEOGRAFI P.J. VETH"
+          }
+        }
+      ],
+      "narration": "Namun catatan resmi berbicara lain. Tidak ditemukan dokumen kota metropolitan gaib, melainkan nama geografi nyata. Peta Salomon Müller 1845 mencatat Tandjong Serandjana, lalu kamus geografi Pieter Johannes Veth 1869 menyebutnya sebuah tanjung."
+    },
+    {
+      "id": "penjelasan",
+      "type": "beat",
+      "photo": "sunset-kotabaru.jpg",
+      "badge": "PENJELASAN LAIN",
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.52,
+          "photo": "sunset-kotabaru.jpg",
+          "frameStyle": "archival",
+          "mood": "arsip",
+          "headline": [
+            {
+              "text": "JEJAK TOPONIM",
+              "accent": false,
+              "size": 86
+            },
+            {
+              "text": "DAYAK SAMIHIM?",
+              "accent": true,
+              "size": 86
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.48,
+          "startPhrase": "hilang dari",
+          "photo": "siring-laut-sore.jpg",
+          "photoPos": "50% 50%",
+          "mood": "misteri",
+          "transition": "hard_cut",
+          "factBar": {
+            "value": "2018",
+            "label": "KAJIAN SEJARAWAN ULM MANSYUR"
+          }
+        }
+      ],
+      "narration": "Sejarawan Universitas Lambung Mangkurat, Mansyur, menduga Saranjana bukan kota modern, melainkan bekas permukiman Dayak Samihim yang ditinggalkan akibat konflik lama. Nama tuanya perlahan hilang dari peta administratif, menyisakan cerita lisan."
+    },
+    {
+      "id": "climax",
+      "type": "climax",
+      "photo": "sunset-kotabaru.jpg",
+      "badge": "YANG TERSISA",
+      "blackoutBefore": true,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.5,
+          "photo": "peta-muller-1845.jpg",
+          "frameStyle": "archival",
+          "mood": "klimaks",
+          "microShake": true,
+          "headline": [
+            {
+              "text": "PETA 1845 NYATA.",
+              "accent": false,
+              "size": 88
+            },
+            {
+              "text": "KOTANYA TANPA BUKTI.",
+              "accent": true,
+              "size": 84
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.5,
+          "startPhrase": "kota metropolitan",
+          "photo": "sunset-kotabaru.jpg",
+          "frameStyle": "archival",
+          "mood": "klimaks",
+          "transition": "hard_cut",
+          "headline": [
+            {
+              "text": "NAMA TUA DI PETA.",
+              "accent": false,
+              "size": 86
+            },
+            {
+              "text": "BUKIT SUNYI DI UJUNG PULAU.",
+              "accent": true,
+              "size": 76
+            }
+          ]
+        }
+      ],
+      "narration": "Peta tua itu nyata. Bukit sunyi Desa Oka-Oka juga nyata. Untuk kota metropolitan gaib, tidak ditemukan catatan resmi yang mendukungnya. Yang tersisa cuma nama tua di peta, dan cerita di ujung pulau."
+    },
+    {
+      "id": "close",
+      "type": "close",
+      "photo": "siring-laut-sore.jpg",
+      "photoPos": "50% 50%",
+      "narration": "Menurutmu mana yang paling masuk akal? Tulis di komentar, ikuti Sudut Lorong Sunyi — dan masih banyak yang bertanya…"
+    }
+  ],
+  "closing": {
+    "mode": "poll",
+    "question": "MENURUTMU SARANJANA ITU APA?",
+    "questionAccent": "PILIH JAWABANMU.",
+    "options": [
+      "Kota gaib yang tak kasatmata",
+      "Bekas permukiman tua yang hilang",
+      "Salah baca nama tanjung di peta 1845",
+      "Urban legend alat berat & konser"
+    ],
+    "ctaText": "Tulis di komentar, ikuti Sudut Lorong Sunyi."
+  },
+  "thumbnails": {
+    "variants": [
+      {
+        "name": "ep10-thumb-a",
+        "photo": "peta-muller-1845.jpg",
+        "bright": 0.76,
+        "focus": [
+          0.5,
+          0.6
+        ],
+        "badge": "KOTABARU · PETA 1845",
+        "lines": [
+          {
+            "text": "KOTA GAIB",
+            "accent": false,
+            "size": 124
+          },
+          {
+            "text": "TERCATAT 1845?",
+            "accent": true,
+            "size": 112
+          }
+        ]
+      },
+      {
+        "name": "ep10-thumb-b",
+        "photo": "sunset-kotabaru.jpg",
+        "bright": 0.76,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "badge": "FAKTA × ARSIP",
+        "lines": [
+          {
+            "text": "SARANJANA",
+            "accent": false,
+            "size": 122
+          },
+          {
+            "text": "BUKAN KOTA?",
+            "accent": true,
+            "size": 116
+          }
+        ]
+      }
+    ]
+  },
+  "release": {
+    "publishTitle": "Kota Gaib Saranjana — Peta 1845 vs Legenda Kotabaru",
+    "shortCaption": "Alat berat disebut dikirim ke kota ini, tapi namanya hilang dari peta modern. Padahal arsip 1845 menulisnya.",
+    "summary": "Menguji legenda Kota Gaib Saranjana di Pulau Laut, Kabupaten Kotabaru, Kalimantan Selatan: mulai dari cerita alat berat 1980-an dan penonton konser hingga bukti peta Salomon Müller (1845), kamus geografi P.J. Veth (1869), serta kajian sejarawan ULM Mansyur (2018).",
+    "hashtags": [
+      "#SudutLorongSunyi",
+      "#Saranjana",
+      "#KotaGaibSaranjana",
+      "#MisteriKalimantan",
+      "#UrbanLegendIndonesia"
+    ],
+    "tiktokHashtags": [
+      "#Saranjana",
+      "#MisteriIndonesia",
+      "#SudutLorongSunyi"
+    ]
+  }
+}

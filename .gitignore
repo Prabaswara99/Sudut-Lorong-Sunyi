@@ -1,0 +1,13 @@
+.env
+studio/node_modules/
+studio/.remotion/
+studio/.whisper-cpp/
+studio/public/
+episodes/*/audio/
+episodes/*/out/
+episodes/*/timings.json
+episodes/*/captions.json
+episodes/*/captions.srt
+__pycache__/
+*.pyc
+*.zip

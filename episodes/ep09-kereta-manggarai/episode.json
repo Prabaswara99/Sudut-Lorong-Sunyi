@@ -1,0 +1,311 @@
+{
+  "id": "ep09-kereta-manggarai",
+  "title": "Kereta Hantu Manggarai",
+  "format": "standard",
+  "label": "FAKTA × LEGENDA",
+  "maxDurationSec": 85,
+  "audio": {
+    "voice": "Algenib",
+    "model": "gemini-3.1-flash-tts-preview",
+    "voSpeed": 1.25,
+    "bgmPreset": "kolonial",
+    "bgmVolume": 0.28,
+    "enableSfx": true
+  },
+  "sources": [
+    "PT Kereta Api Indonesia (Persero) & Heritage KAI — Sejarah Stasiun Manggarai (1918) dan Balai Yasa Manggarai (1920)",
+    "Historia.id, Tirto.id & Detik.com — Arsip Tragedi Bintaro I (19 Oktober 1987, KA 225 vs KA 220)",
+    "Zaenuddin HM — Kisah-Kisah Edan Seputar Djakarta Tempo Doeloe (Kesaksian Sutrisno, Bukit Duri)",
+    "SindoNews, Kumparan & Okezone — Laporan Legenda Urban Kereta Hantu Manggarai"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "photo": "manggarai-night.jpg",
+      "flicker": true,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.55,
+          "photo": "manggarai-night.jpg",
+          "photoPos": "50% 50%",
+          "headline": [
+            {
+              "text": "PUKUL 03.30 WIB.",
+              "accent": false,
+              "size": 88
+            },
+            {
+              "text": "SIRINE MERAUNG SENDIRI.",
+              "accent": true,
+              "size": 84
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.45,
+          "startPhrase": "jadwal kereta",
+          "photo": "manggarai-peron-bawah.jpg",
+          "photoPos": "50% 50%",
+          "transition": "cut_flash",
+          "headline": [
+            {
+              "text": "TANPA MASINIS.",
+              "accent": false,
+              "size": 90
+            },
+            {
+              "text": "TANPA LAMPU.",
+              "accent": true,
+              "size": 92
+            }
+          ]
+        }
+      ],
+      "narration": "Pukul tiga dini hari, sirine perlintasan mendadak meraung — padahal jadwal kereta pertama baru jalan pukul lima. Siapa yang melintas?"
+    },
+    {
+      "id": "konteks",
+      "type": "context",
+      "photo": "manggarai-utara.jpg",
+      "badge": "ARSIP KOLONIAL · JAKARTA SELATAN",
+      "shots": [
+        {
+          "type": "map_radar",
+          "durationRatio": 0.52,
+          "map": {
+            "title": "STASIUN MANGGARAI",
+            "coords": "6°12'28\"S 106°51'10\"E",
+            "elevation": "TEBET · JAKARTA SELATAN",
+            "image": "map-manggarai.jpg",
+            "geo": {
+              "centerLat": -6.2118,
+              "centerLon": 106.8513,
+              "zoom": 16,
+              "style": "satellite"
+            },
+            "routeMode": "trail",
+            "route": [
+              {
+                "label": "PERLINTASAN BUKIT DURI",
+                "lat": -6.2158,
+                "lon": 106.8498,
+                "labelPos": "bottom"
+              },
+              {
+                "label": "STASIUN MANGGARAI",
+                "lat": -6.2078,
+                "lon": 106.8528,
+                "labelPos": "top"
+              }
+            ],
+            "revealPhoto": "manggarai-utara.jpg",
+            "revealCaption": "STASIUN MANGGARAI",
+            "revealSubline": "TEBET · JAKARTA SELATAN"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.48,
+          "startPhrase": "Balai Yasa",
+          "photo": "manggarai-1918.jpg",
+          "frameStyle": "archival",
+          "mood": "arsip",
+          "factBar": {
+            "value": "1918",
+            "label": "STASIUN MANGGARAI RESMI DIBUKA (1 MEI)"
+          }
+        }
+      ],
+      "narration": "Inilah Stasiun Manggarai di Jakarta Selatan. Dibuka Belanda pada 1 Mei 1918 bersama Balai Yasa pada 1920 — kini jadi simpul KRL tersibuk sekaligus pusat legenda urban paling terkenal di ibu kota."
+    },
+    {
+      "id": "kesaksian",
+      "type": "beat",
+      "photo": "depo-bukit-duri.jpg",
+      "badge": "KESAKSIAN · BUKIT DURI",
+      "shots": [
+        {
+          "type": "quote_card",
+          "durationRatio": 0.55,
+          "quote": {
+            "sourceLabel": "CERITA URBAN · ERA 1990-AN",
+            "quote": "Bel perlintasan berbunyi sekitar pukul 03.30 — lalu empat gerbong KRL gelap melintas kencang tanpa masinis.",
+            "attribution": "Kisah Sutrisno · Catatan Urban Legend Jakarta",
+            "photo": "depo-bukit-duri.jpg"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.45,
+          "startPhrase": "empat gerbong",
+          "photo": "krl-bogor-manggarai.jpg",
+          "frameStyle": "archival",
+          "mood": "misteri"
+        }
+      ],
+      "narration": "Sejak era sembilan puluhan, beredar cerita penjaga perlintasan Bukit Duri bernama Sutrisno. Sekitar pukul setengah empat pagi, bel berbunyi sendiri — lalu empat gerbong gelap melesat dari arah Bogor tanpa lampu dan tanpa masinis."
+    },
+    {
+      "id": "arsip_bintaro",
+      "type": "beat",
+      "photo": "balai-yasa-emplasemen.jpg",
+      "badge": "CATATAN SEJARAH · 1987",
+      "shots": [
+        {
+          "type": "evidence_card",
+          "durationRatio": 0.55,
+          "evidence": {
+            "docId": "ARSIP // PERKERETAAPIAN",
+            "agency": "DOKUMENTASI TRAGEDI BINTARO I",
+            "date": "19 OKTOBER 1987",
+            "headline": "TABRAKAN KA 225 VS KA 220",
+            "summary": "Adu banteng di jalur tunggal Pondok Betung menewaskan lebih dari 150 jiwa. Sebagian bangkai gerbong diamankan di depo sekitar Manggarai sebelum dibesituakan.",
+            "highlight": "lebih dari 150 jiwa",
+            "photo": "balai-yasa-emplasemen.jpg"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.45,
+          "startPhrase": "bangkai gerbongnya",
+          "photo": "balai-yasa-depot.jpg",
+          "frameStyle": "archival",
+          "mood": "arsip",
+          "transition": "zoom_punch",
+          "factBar": {
+            "value": "150+",
+            "label": "KORBAN JIWA TRAGEDI BINTARO (1987)"
+          }
+        }
+      ],
+      "narration": "Aura kelamnya kerap dikaitkan dengan Tragedi Bintaro, 19 Oktober 1987. Tabrakan kereta api 225 dan 220 menewaskan lebih dari seratus lima puluh jiwa — dan bangkai gerbongnya sempat disimpan di sekitar kompleks Balai Yasa Manggarai."
+    },
+    {
+      "id": "climax",
+      "type": "climax",
+      "photo": "manggarai-emplacement.jpg",
+      "badge": "ANTARA FAKTA & CERITA MALAM",
+      "blackoutBefore": true,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.52,
+          "photo": "manggarai-emplacement.jpg",
+          "frameStyle": "archival",
+          "mood": "klimaks",
+          "microShake": true,
+          "headline": [
+            {
+              "text": "KERETA LANGSIR?",
+              "accent": false,
+              "size": 90
+            },
+            {
+              "text": "ATAU KISAH LAMA?",
+              "accent": true,
+              "size": 86
+            }
+          ]
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.48,
+          "startPhrase": "sebelum subuh",
+          "photo": "manggarai-night.jpg",
+          "photoPos": "50% 45%",
+          "mood": "klimaks",
+          "transition": "hard_cut",
+          "headline": [
+            {
+              "text": "SEBELUM SUBUH.",
+              "accent": false,
+              "size": 90
+            },
+            {
+              "text": "MANGGARAI TAK PERNAH SEPI.",
+              "accent": true,
+              "size": 78
+            }
+          ]
+        }
+      ],
+      "narration": "Catatan resmi tak pernah mengonfirmasi kereta tanpa masinis. Bisa jadi itu kereta langsir dinas dini hari. Namun tiap bel perlintasan berbunyi sebelum subuh, kisah Kereta Hantu Manggarai selalu hidup lagi."
+    },
+    {
+      "id": "close",
+      "type": "close",
+      "photo": "manggarai-night.jpg",
+      "photoPos": "50% 50%",
+      "narration": "Pernah alami kejadian ganjil saat naik kereta malam? Ceritakan di komentar, dan ikuti Sudut Lorong Sunyi."
+    }
+  ],
+  "closing": {
+    "mode": "kiriman",
+    "question": "PERNAH ALAMI KEJADIAN GANJIL",
+    "questionAccent": "DI STASIUN ATAU KRL MALAM?",
+    "options": [
+      "Pernah, di Manggarai / Bukit Duri",
+      "Pernah, di stasiun lain",
+      "Belum, tapi sering dengar ceritanya",
+      "Hanya kereta langsir & kelelahan"
+    ],
+    "ctaText": "Ceritakan di komentar, dan ikuti Sudut Lorong Sunyi."
+  },
+  "thumbnails": {
+    "variants": [
+      {
+        "name": "ep09-thumb-a",
+        "photo": "manggarai-night.jpg",
+        "bright": 0.78,
+        "focus": [0.5, 0.5],
+        "badge": "STASIUN MANGGARAI · 1918",
+        "lines": [
+          {
+            "text": "KERETA 03.30?",
+            "accent": false,
+            "size": 116
+          },
+          {
+            "text": "TANPA MASINIS.",
+            "accent": true,
+            "size": 116
+          }
+        ]
+      },
+      {
+        "name": "ep09-thumb-b",
+        "photo": "balai-yasa-depot.jpg",
+        "bright": 0.78,
+        "focus": [0.5, 0.5],
+        "badge": "ARSIP 1987",
+        "lines": [
+          {
+            "text": "BALAI YASA",
+            "accent": false,
+            "size": 124
+          },
+          {
+            "text": "MANGGARAI.",
+            "accent": true,
+            "size": 124
+          }
+        ]
+      }
+    ]
+  },
+  "release": {
+    "publishTitle": "Kereta Hantu Manggarai — Legenda 03.30 vs Tragedi 1987",
+    "shortCaption": "Sirine berbunyi pukul 03.30 di Bukit Duri padahal KRL belum beroperasi. Ini sejarah Stasiun Manggarai 1918 & Tragedi Bintaro 1987 di balik legendanya.",
+    "summary": "Menelusuri legenda Kereta Hantu Manggarai di Jakarta Selatan: kisah penjaga perlintasan Bukit Duri era 1990-an, sejarah Stasiun Manggarai (1918) dan Balai Yasa (1920), kaitan dengan bangkai gerbong Tragedi Bintaro 19 Oktober 1987, serta penjelasan operasional kereta langsir dini hari.",
+    "hashtags": [
+      "#SudutLorongSunyi",
+      "#KeretaHantuManggarai",
+      "#StasiunManggarai",
+      "#MisteriJakarta",
+      "#UrbanLegendIndonesia"
+    ]
+  }
+}

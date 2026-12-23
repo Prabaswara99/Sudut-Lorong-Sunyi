@@ -1,0 +1,21 @@
+{
+  "notes": "Kamus normalisasi singkatan & simbol untuk Gemini TTS. Angka & tahun otomatis dikonversi oleh int_to_id() di common.py.",
+  "replacements": {
+    "TNI AU": "te en i a u",
+    "TNI AD": "te en i a de",
+    "TNI AL": "te en i a el",
+    "PVMBG": "pe ve em be ge",
+    "KNKT": "ka en ka te",
+    "BASARNAS": "basarnas",
+    "SAR": "sar",
+    "TAWS": "taws",
+    "VOC": "ve o ce",
+    "MDPL": "meter di atas permukaan laut",
+    "mdpl": "meter di atas permukaan laut",
+    "SMA": "es em a",
+    "SMP": "es em pe",
+    "KRL": "ka er el",
+    "FAKTA × LEGENDA": "fakta dan legenda",
+    "×": "dan"
+  }
+}

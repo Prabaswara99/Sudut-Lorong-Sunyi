@@ -1,0 +1,413 @@
+{
+  "id": "ep07-gunungsalak",
+  "title": "Misteri Gunung Salak",
+  "format": "standard",
+  "label": "FAKTA × LEGENDA",
+  "maxDurationSec": 98,
+  "audio": {
+    "voice": "Algenib",
+    "model": "gemini-3.1-flash-tts-preview",
+    "bgm": "shared/audio/bed_horror_drone.wav",
+    "bgmVolume": 0.28,
+    "enableSfx": true
+  },
+  "sources": [
+    "PVMBG — Badan Geologi Kementerian ESDM (Profil Gunung Salak & Kawah Ratu, Juli 2007)",
+    "KNKT — Laporan Akhir Investigasi Kecelakaan Sukhoi Superjet 100 RA-97004 (Mei 2012)",
+    "TNI AU / Dokumentasi Skadron Udara 4 — Insiden Casa 212 Gunung Salak (Juni 2008)",
+    "Taman Nasional Gunung Halimun Salak & Operasi SAR Pendaki Puncak Manik (Nov 2024)"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "photo": "hutan-kabut.jpg",
+      "flicker": true,
+      "gapAfter": 0.25,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.48,
+          "photo": "hutan-kabut.jpg",
+          "photoPos": "50% 42%",
+          "mood": "misteri",
+          "kenBurns": { "fromScale": 1.02, "toScale": 1.12, "panX": -8, "panY": -4 },
+          "headline": [
+            { "text": "PENDAKI HILANG.", "accent": false, "size": 100 },
+            { "text": "DUA PESAWAT JATUH.", "accent": true, "size": 98 }
+          ]
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.52,
+          "photo": "salak-malam.jpg",
+          "photoPos": "50% 48%",
+          "mood": "misteri",
+          "transition": "cut_flash",
+          "kenBurns": { "fromScale": 1.05, "toScale": 1.16, "panX": 8, "panY": -6 },
+          "headline": [
+            { "text": "PADAHAL TINGGINYA", "accent": false, "size": 94 },
+            { "text": "CUMA 2.211 METER.", "accent": true, "size": 100 }
+          ]
+        }
+      ],
+      "narration": "Kenapa gunung yang tidak terlalu tinggi ini bisa menelan banyak pendaki — sampai dua pesawat jatuh di kabutnya?"
+    },
+    {
+      "id": "ctx",
+      "type": "context",
+      "photo": "salak-bogor.jpg",
+      "badge": "BOGOR – SUKABUMI · JAWA BARAT",
+      "gapAfter": 0.25,
+      "shots": [
+        {
+          "type": "map_radar",
+          "durationRatio": 0.38,
+          "map": {
+            "title": "GUNUNG SALAK",
+            "coords": "06°43'S 106°44'E",
+            "elevation": "PERBATASAN BOGOR & SUKABUMI · JAWA BARAT",
+            "image": "map-salak-lokasi.jpg",
+            "geo": {
+              "centerLat": -6.65,
+              "centerLon": 106.76,
+              "zoom": 12,
+              "style": "satellite"
+            },
+            "routeMode": "trail",
+            "route": [
+              { "label": "BOGOR", "lat": -6.597, "lon": 106.806, "labelPos": "top" },
+              { "label": "TAMAN NASIONAL", "lat": -6.665, "lon": 106.768 },
+              { "label": "GUNUNG SALAK", "lat": -6.716, "lon": 106.733 }
+            ],
+            "revealPhoto": "salak-bogor.jpg",
+            "revealCaption": "GUNUNG SALAK · 2.211 MDPL",
+            "revealSubline": "PERBATASAN BOGOR & SUKABUMI"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.34,
+          "startPhrase": "terakhir meletus",
+          "photo": "salak-bogor.jpg",
+          "photoPos": "50% 34%",
+          "mood": "misteri",
+          "transition": "cut_flash",
+          "kenBurns": { "fromScale": 1.03, "toScale": 1.13, "panX": 0, "panY": -8 },
+          "headline": [
+            { "text": "GUNUNG SALAK", "accent": false, "size": 102 },
+            { "text": "2.211 MDPL · GUNUNG API AKTIF", "accent": true, "size": 58 }
+          ],
+          "factBar": {
+            "value": "1938",
+            "label": "ERUPSI TERAKHIR TERCATAT\nTAMAN NASIONAL HALIMUN SALAK SEJAK 2003"
+          },
+          "credit": {
+            "label": "GUNUNG SALAK DARI BOGOR",
+            "license": "WIKIMEDIA COMMONS · CC BY-SA 4.0",
+            "sourceType": "commons"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.28,
+          "startPhrase": "Ciri khasnya",
+          "photo": "salak-awan3.jpg",
+          "photoPos": "50% 40%",
+          "mood": "misteri",
+          "transition": "cut_flash",
+          "kenBurns": { "fromScale": 1.06, "toScale": 1.18, "panX": -10, "panY": -6 },
+          "headline": [
+            { "text": "KABUT TURUN", "accent": false, "size": 98 },
+            { "text": "KAPAN SAJA.", "accent": true, "size": 98 }
+          ],
+          "credit": {
+            "label": "PUNCAK SALAK TERTUTUP AWAN",
+            "license": "UCHUP19 · CC BY-SA 4.0",
+            "sourceType": "commons"
+          }
+        }
+      ],
+      "narration": "Ini Gunung Salak di perbatasan Bogor dan Sukabumi. Gunung api aktif yang terakhir meletus pada 1938 — dan sejak 2003 hutannya menjadi bagian Taman Nasional. Ciri khasnya satu: kabut tebal yang bisa turun kapan saja."
+    },
+    {
+      "id": "beat1",
+      "type": "beat",
+      "photo": "jalur-bunder-r.jpg",
+      "badge": "PENDAKI & GAS KAWAH",
+      "flicker": true,
+      "gapAfter": 0.25,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.35,
+          "photo": "jalur-bunder-r.jpg",
+          "photoPos": "50% 42%",
+          "mood": "misteri",
+          "kenBurns": { "fromScale": 1.03, "toScale": 1.15, "panX": 0, "panY": -8 },
+          "headline": [
+            { "text": "TERSESAT DI", "accent": false, "size": 96 },
+            { "text": "PUNCAK MANIK", "accent": true, "size": 96 }
+          ],
+          "subline": "Nov 2024: 5 pelajar dievakuasi tim SAR.",
+          "credit": {
+            "label": "JALUR SETAPAK GUNUNG BUNDER",
+            "license": "GRETHARETHA · CC BY-SA 4.0",
+            "sourceType": "commons"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.23,
+          "startPhrase": "Delapan tahun",
+          "photo": "salak-lembah.jpg",
+          "photoPos": "50% 46%",
+          "mood": "misteri",
+          "transition": "cut_flash",
+          "kenBurns": { "fromScale": 1.04, "toScale": 1.14, "panX": 10, "panY": -4 },
+          "headline": [
+            { "text": "47 PEZIARAH", "accent": false, "size": 96 },
+            { "text": "TERJEBAK CUACA", "accent": true, "size": 92 }
+          ],
+          "subline": "Medan curam & kabut ekstrem.",
+          "credit": {
+            "label": "LEMBAH PUNCAK SALAK I",
+            "license": "TONI WÖHRL & SANG CAI · CC BY-SA 4.0",
+            "sourceType": "commons"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.18,
+          "startPhrase": "Tapi bukan cuma",
+          "photo": "kawah-ratu.jpg",
+          "photoPos": "50% 48%",
+          "mood": "natural",
+          "transition": "zoom_punch",
+          "kenBurns": { "fromScale": 1.04, "toScale": 1.16, "panX": -8, "panY": -6 },
+          "headline": [
+            { "text": "MEMBUNUH", "accent": false, "size": 102 },
+            { "text": "TANPA TERLIHAT", "accent": true, "size": 96 }
+          ],
+          "credit": {
+            "label": "KAWAH RATU · GUNUNG SALAK",
+            "license": "TONI WÖHRL & SANG CAI · CC BY-SA 4.0",
+            "sourceType": "commons"
+          }
+        },
+        {
+          "type": "evidence_card",
+          "durationRatio": 0.24,
+          "startPhrase": "enam siswa",
+          "transition": "cut_flash",
+          "evidence": {
+            "docId": "CATATAN PVMBG // 2007",
+            "agency": "BADAN GEOLOGI · PVMBG",
+            "date": "7 JULI 2007",
+            "headline": "GAS BERACUN KAWAH RATU",
+            "summary": "6 siswa meninggal mendadak akibat lonjakan gas vulkanik beracun.",
+            "highlight": "gas vulkanik beracun",
+            "photo": "kawah-ratu2.jpg"
+          }
+        }
+      ],
+      "narration": "Pada November 2024, lima pelajar SMA tersesat di jalur Puncak Manik sebelum dievakuasi tim SAR. Delapan tahun sebelumnya, 47 peziarah terjebak cuaca ekstrem. Tapi bukan cuma kabut. Juli 2007, enam siswa meninggal di dekat Kawah Ratu akibat gas beracun yang naik mendadak."
+    },
+    {
+      "id": "beat2",
+      "type": "beat",
+      "photo": "casa212-tniau.jpg",
+      "badge": "INSIDEN UDARA · 2008",
+      "gapAfter": 0.50,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.55,
+          "photo": "casa212-tniau.jpg",
+          "frameStyle": "archival",
+          "mood": "arsip",
+          "headline": [
+            { "text": "PESAWAT PUN", "accent": false, "size": 100 },
+            { "text": "JATUH DI SINI", "accent": true, "size": 100 }
+          ],
+          "subline": "Juni 2008: Casa 212 TNI AU jatuh di lerengnya.",
+          "credit": {
+            "label": "CASA C-212 · SKADRON UDARA 4 TNI AU",
+            "license": "DOK. TNI ANGKATAN UDARA · PUBLIC DOMAIN",
+            "sourceType": "news_archive"
+          }
+        },
+        {
+          "type": "map_radar",
+          "durationRatio": 0.45,
+          "startPhrase": "jatuh di lerengnya",
+          "transition": "cut_flash",
+          "map": {
+            "title": "SEKTOR LERENG SALAK",
+            "coords": "KORIDOR UDARA BOGOR–SUKABUMI",
+            "elevation": "BUKAN KECELAKAAN PESAWAT TERAKHIR",
+            "image": "map-salak-flight.jpg",
+            "geo": {
+              "centerLat": -6.64,
+              "centerLon": 106.74,
+              "zoom": 12,
+              "style": "satellite"
+            },
+            "routeMode": "flight",
+            "route": [
+              { "label": "ATANG SENDJAJA", "lat": -6.551, "lon": 106.762 },
+              { "label": "LERENG SALAK", "lat": -6.712, "lon": 106.726 }
+            ],
+            "revealPhoto": "salak-lembah.jpg",
+            "revealCaption": "CASA 212 · JUNI 2008",
+            "revealSubline": "18 KORBAN JIWA DI LERENG CURAM"
+          }
+        }
+      ],
+      "narration": "Dan yang ditelan gunung ini bukan hanya pendaki. Juni 2008, pesawat Casa 212 milik TNI AU jatuh di lerengnya dan menewaskan 18 orang. Itu bukan kecelakaan pesawat terakhir di sini."
+    },
+    {
+      "id": "climax",
+      "type": "climax",
+      "photo": "sukhoi-crash-knkt.jpg",
+      "blackoutBefore": true,
+      "gapAfter": 0.30,
+      "shots": [
+        {
+          "type": "photo",
+          "durationRatio": 0.36,
+          "photo": "sukhoi-97004.jpg",
+          "photoPos": "48% 48%",
+          "mood": "klimaks",
+          "kenBurns": { "fromScale": 1.03, "toScale": 1.14, "panX": -10, "panY": -4 },
+          "headline": [
+            { "text": "9 MEI 2012.", "accent": false, "size": 102 },
+            { "text": "HILANG DARI RADAR.", "accent": true, "size": 90 }
+          ],
+          "credit": {
+            "label": "SUKHOI SUPERJET 100 (RA-97004)",
+            "license": "KATSUHIKO TOKUNAGA · CC BY-SA 2.0",
+            "sourceType": "news_archive"
+          }
+        },
+        {
+          "type": "photo",
+          "durationRatio": 0.32,
+          "startPhrase": "Esoknya",
+          "photo": "sukhoi-cliff-knkt.jpg",
+          "frameStyle": "archival",
+          "mood": "natural",
+          "transition": "cut_flash",
+          "microShake": true,
+          "headline": [
+            { "text": "MENABRAK TEBING.", "accent": false, "size": 102 },
+            { "text": "45 ORANG TEWAS.", "accent": true, "size": 94 }
+          ],
+          "credit": {
+            "label": "TITIK PUING SUKHOI · DOK. KNKT",
+            "license": "KOMITE NASIONAL KESELAMATAN TRANSPORTASI · PUBLIC DOMAIN",
+            "sourceType": "news_archive"
+          }
+        },
+        {
+          "type": "evidence_card",
+          "durationRatio": 0.32,
+          "startPhrase": "Penyelidikan KNKT",
+          "transition": "cut_flash",
+          "evidence": {
+            "docId": "LAPORAN AKHIR KNKT // 2012",
+            "agency": "KNKT REPUBLIK INDONESIA",
+            "date": "9 MEI 2012",
+            "headline": "PESAWAT TIDAK RUSAK",
+            "summary": "Pesawat laik terbang — peringatan medan terabaikan di balik kabut.",
+            "highlight": "peringatan medan terabaikan",
+            "photo": "sukhoi-crash-knkt.jpg"
+          }
+        }
+      ],
+      "narration": "9 Mei 2012, Sukhoi Superjet 100 sedang terbang demonstrasi dari Jakarta lalu hilang dari radar. Esoknya, puingnya ditemukan menempel di tebing Gunung Salak — 45 orang tewas. Penyelidikan KNKT menyimpulkan pesawat tidak rusak, awak mengabaikan peringatan medan di balik kabut."
+    },
+    {
+      "id": "beat3",
+      "type": "beat",
+      "photo": "salak-sawah.jpg",
+      "badge": "LAPISAN CERITA WARGA",
+      "gapAfter": 0.25,
+      "shots": [
+        {
+          "type": "quote_card",
+          "durationRatio": 1.0,
+          "quote": {
+            "sourceLabel": "KEPERCAYAAN WARGA SETEMPAT",
+            "quote": "Warga di kakinya meyakini gunung ini dijaga Prabu Siliwangi, dan makam keramat di Puncak Manik tetap diziarahi.",
+            "attribution": "Tradisi Lisan Kawasan Gunung Salak",
+            "photo": "salak-sawah.jpg"
+          }
+        }
+      ],
+      "narration": "Di luar catatan resmi, warga di kakinya meyakini gunung ini dijaga Prabu Siliwangi."
+    },
+    {
+      "id": "close",
+      "type": "close",
+      "photo": "salak-awan1.jpg",
+      "gapAfter": 0.30,
+      "narration": "Labelnya FAKTA × LEGENDA. Menurutmu nomor berapa yang paling masuk akal? Tulis di komentar, ikuti Sudut Lorong Sunyi — dan masih banyak yang bertanya..."
+    }
+  ],
+  "closing": {
+    "mode": "poll",
+    "question": "KENAPA GUNUNG SALAK",
+    "questionAccent": "SERING MENELAN KORBAN?",
+    "options": [
+      "Cuaca & kabut ekstrem",
+      "Gas beracun kawah",
+      "Medan & jalur rumit",
+      "Misteri penunggu gunung"
+    ],
+    "ctaText": "Pilih nomornya di komentar, dan ikuti Sudut Lorong Sunyi."
+  },
+  "thumbnails": {
+    "variants": [
+      {
+        "name": "ep07-thumb-a",
+        "photo": "sukhoi-97004.jpg",
+        "bright": 0.76,
+        "focus": [0.65, 0.45],
+        "badge": "GUNUNG SALAK · 2.211 M",
+        "lines": [
+          { "text": "2 PESAWAT", "accent": false, "size": 128 },
+          { "text": "JATUH DI SINI.", "accent": true, "size": 120 }
+        ]
+      },
+      {
+        "name": "ep07-thumb-b",
+        "photo": "sukhoi-cliff-knkt.jpg",
+        "bright": 0.78,
+        "badge": "9 MEI 2012 · DOK. KNKT",
+        "lines": [
+          { "text": "45 ORANG", "accent": false, "size": 128 },
+          { "text": "TEWAS DI TEBING.", "accent": true, "size": 110 }
+        ]
+      }
+    ]
+  },
+  "release": {
+    "publishTitle": "Cuma 2.211 Meter, Tapi 2 Pesawat Jatuh | Gunung Salak",
+    "shortCaption": "Cuma 2.211 mdpl, tapi pendaki sampai dua pesawat jatuh di Gunung Salak.",
+    "summary": "Tingginya cuma 2.211 mdpl, tapi daftar pendaki tersesat, keracunan gas Kawah Ratu, hingga kecelakaan pesawat Casa 212 dan Sukhoi Superjet 100 di Gunung Salak tercatat panjang sekali.",
+    "hashtags": [
+      "#GunungSalak",
+      "#MisteriIndonesia",
+      "#HororIndonesia",
+      "#FaktaMisteri",
+      "#SudutLorongSunyi",
+      "#Shorts"
+    ],
+    "tiktokHashtags": [
+      "#GunungSalak",
+      "#MisteriIndonesia",
+      "#SudutLorongSunyi"
+    ]
+  }
+}
